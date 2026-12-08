@@ -14,6 +14,7 @@ ip-asn, 6453, direct
 ip-asn, 6775, direct
 ip-asn, 6939, direct
 ip-asn, 7862, direct
+ip-asn, 8075, direct
 ip-asn, 8772, direct
 ip-asn, 8849, direct
 ip-asn, 9009, direct
@@ -32,7 +33,6 @@ ip-asn, 16276, direct
 ip-asn, 16284, direct
 ip-asn, 16509, direct
 ip-asn, 16625, direct
-ip-asn, 20021, direct
 ip-asn, 20598, direct
 ip-asn, 20940, direct
 ip-asn, 21245, direct
@@ -50,11 +50,10 @@ ip-asn, 30998, direct
 ip-asn, 31027, direct
 ip-asn, 31713, direct
 ip-asn, 31898, direct
-ip-asn, 32034, direct
-ip-asn, 32167, direct
 ip-asn, 32934, direct
 ip-asn, 35487, direct
 ip-asn, 36183, direct
+ip-asn, 36666, direct
 ip-asn, 36872, direct
 ip-asn, 36873, direct
 ip-asn, 36911, direct
@@ -77,6 +76,7 @@ ip-asn, 37025, direct
 ip-asn, 37056, direct
 ip-asn, 37058, direct
 ip-asn, 37076, direct
+ip-asn, 37077, direct
 ip-asn, 37088, direct
 ip-asn, 37104, direct
 ip-asn, 37125, direct
@@ -109,7 +109,6 @@ ip-asn, 37405, direct
 ip-asn, 37420, direct
 ip-asn, 37426, direct
 ip-asn, 37433, direct
-ip-asn, 37443, direct
 ip-asn, 37445, direct
 ip-asn, 37452, direct
 ip-asn, 37468, direct
@@ -135,13 +134,13 @@ ip-asn, 37659, direct
 ip-asn, 37660, direct
 ip-asn, 37661, direct
 ip-asn, 37662, direct
+ip-asn, 37676, direct
 ip-asn, 37682, direct
 ip-asn, 37686, direct
 ip-asn, 37687, direct
 ip-asn, 37688, direct
 ip-asn, 37714, direct
 ip-asn, 39120, direct
-ip-asn, 40776, direct
 ip-asn, 43357, direct
 ip-asn, 44324, direct
 ip-asn, 44444, direct
@@ -158,11 +157,11 @@ ip-asn, 55256, direct
 ip-asn, 58065, direct
 ip-asn, 60068, direct
 ip-asn, 60171, direct
-ip-asn, 60728, direct
 ip-asn, 62044, direct
 ip-asn, 62651, direct
+ip-asn, 63099, direct
 ip-asn, 63911, direct
-ip-asn, 134494, direct
+ip-asn, 131274, direct
 ip-asn, 135377, direct
 ip-asn, 136258, direct
 ip-asn, 136907, direct
@@ -170,6 +169,7 @@ ip-asn, 139341, direct
 ip-asn, 139923, direct
 ip-asn, 140666, direct
 ip-asn, 142002, direct
+ip-asn, 197324, direct
 ip-asn, 198504, direct
 ip-asn, 198566, direct
 ip-asn, 199524, direct
@@ -177,7 +177,6 @@ ip-asn, 199834, direct
 ip-asn, 200690, direct
 ip-asn, 200927, direct
 ip-asn, 201217, direct
-ip-asn, 202610, direct
 ip-asn, 202656, direct
 ip-asn, 203020, direct
 ip-asn, 205563, direct
@@ -189,9 +188,9 @@ ip-asn, 210842, direct
 ip-asn, 211119, direct
 ip-asn, 211612, direct
 ip-asn, 212238, direct
+ip-asn, 212895, direct
 ip-asn, 213476, direct
 ip-asn, 213541, direct
-ip-asn, 214238, direct
 ip-asn, 214242, direct
 ip-asn, 214266, direct
 ip-asn, 214354, direct
@@ -247,7 +246,6 @@ ip-asn, 328362, direct
 ip-asn, 328376, direct
 ip-asn, 328387, direct
 ip-asn, 328401, direct
-ip-asn, 328419, direct
 ip-asn, 328447, direct
 ip-asn, 328451, direct
 ip-asn, 328457, direct
@@ -330,7 +328,6 @@ ip-asn, 329460, direct
 ip-asn, 329476, direct
 ip-asn, 329487, direct
 ip-asn, 329490, direct
-ip-asn, 329503, direct
 ip-asn, 329511, direct
 ip-asn, 329534, direct
 ip-asn, 329547, direct
@@ -353,6 +350,7 @@ ip-asn, 329724, direct
 ip-asn, 329739, direct
 ip-asn, 329740, direct
 ip-asn, 329751, direct
+ip-asn, 329772, direct
 ip-asn, 394089, direct
 ip-asn, 395793, direct
 ip-asn, 396982, direct
