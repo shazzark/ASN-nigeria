@@ -1,7 +1,7 @@
 {
   "countryCode": "NG",
   "meaning": "DB-IP Lite's country-geolocation classification of IP ranges as NG. Coverage is limited to its Lite dataset and does not mean registry allocation, current BGP announcement, or physical location is guaranteed.",
-  "fetchedAt": "2026-12-08T02:19:31.109Z",
+  "fetchedAt": "2026-12-17T13:28:48.261Z",
   "releaseMonth": "2026-12",
   "records": {
     "sourceCountryRows": 711243,

@@ -111,6 +111,7 @@ ip-cidr, 102.165.124.0/22, direct
 ip-cidr, 102.165.184.0/22, direct
 ip-cidr, 102.176.240.0/22, direct
 ip-cidr, 102.176.244.0/22, direct
+ip-cidr, 102.200.100.0/22, direct
 ip-cidr, 102.200.128.0/22, direct
 ip-cidr, 102.200.136.0/23, direct
 ip-cidr, 102.200.237.0/24, direct
@@ -483,6 +484,7 @@ ip6-cidr, 2c0f:5380::/32, direct
 ip6-cidr, 2c0f:5480::/32, direct
 ip6-cidr, 2c0f:56a0::/32, direct
 ip6-cidr, 2c0f:5820::/32, direct
+ip6-cidr, 2c0f:5fa0::/32, direct
 ip6-cidr, 2c0f:6200::/32, direct
 ip6-cidr, 2c0f:62c0::/32, direct
 ip6-cidr, 2c0f:63c0::/32, direct
