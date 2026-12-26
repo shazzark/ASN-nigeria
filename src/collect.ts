@@ -1,7 +1,7 @@
 import { readFile } from "node:fs/promises";
 import { resolve } from "node:path";
 import { parseDelegatedStatistics } from "./parsers/delegated-stats";
-import { fetchAfrinicStatistics, AFRINIC_STATS_URL } from "./sources/afrinic";
+import { fetchAfrinicSnapshot, AFRINIC_STATS_URL } from "./sources/afrinic";
 import { fetchApnicStatistics, APNIC_STATS_URL } from "./sources/apnic";
 import { fetchArinStatistics, ARIN_STATS_URL } from "./sources/arin";
 import { fetchLacnicStatistics, LACNIC_STATS_URL } from "./sources/lacnic";
@@ -19,7 +19,6 @@ import type { CountryIpDataset } from "./types/country-ip";
 const SOURCES = [
   {
     registry: "afrinic",
-    fetch: fetchAfrinicStatistics,
     sourceUrl: AFRINIC_STATS_URL,
     documentationUrl: "https://ftp.afrinic.net/stats/afrinic/README-EXTENDED.txt",
     termsUrl: "https://ftp.afrinic.net/stats/afrinic/README-EXTENDED.txt",
@@ -73,8 +72,11 @@ interface PreparedAllocations {
 
 async function prepareAllocations(sourceTexts: Partial<Record<RegistryName, string>> | undefined): Promise<PreparedAllocations> {
   const snapshots = await Promise.all(SOURCES.map(async (source) => {
-    const text = sourceTexts?.[source.registry] ?? await source.fetch();
-    return parseDelegatedStatistics(text, source.registry);
+    const fixture = sourceTexts?.[source.registry];
+    if (fixture !== undefined) return { ...parseDelegatedStatistics(fixture, source.registry), sourceUrl: source.sourceUrl };
+    if (source.registry === "afrinic") return fetchAfrinicSnapshot();
+    const text = await source.fetch();
+    return { ...parseDelegatedStatistics(text, source.registry), sourceUrl: source.sourceUrl };
   }));
   const records = snapshots.flatMap((snapshot) => snapshot.records);
   const resources = validateResources(records);
@@ -82,7 +84,7 @@ async function prepareAllocations(sourceTexts: Partial<Record<RegistryName, stri
     const source = SOURCES.find((candidate) => candidate.registry === snapshot.registry)!;
     return {
       registry: source.registry,
-      sourceUrl: source.sourceUrl,
+      sourceUrl: snapshot.sourceUrl,
       sourceSerial: snapshot.serial,
       records: snapshot.declaredRecordCount,
       selectedNgRecords: snapshot.records.length,

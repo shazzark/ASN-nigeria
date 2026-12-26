@@ -70,7 +70,7 @@ npm run build
 npm run update
 ```
 
-`npm run update` needs IPv4 HTTPS access to `ftp.afrinic.net`, `ftp.apnic.net`, `ftp.arin.net`, `ftp.lacnic.net`, `db-ip.com`, and `download.db-ip.com`. It uses Node's native HTTPS client with normal TLS certificate verification; TLS checks are not disabled. The DB-IP CSV archives are downloaded to memory, bounded to 16 MiB compressed and 64 MiB expanded, and are not saved into the repository.
+`npm run update` needs IPv4 HTTPS access to `ftp.ripe.net`, `ftp.iana.org`, `ftp.apnic.net`, `ftp.arin.net`, `ftp.lacnic.net`, `db-ip.com`, and `download.db-ip.com`. It uses Node's native HTTPS client with normal TLS certificate verification; TLS checks are not disabled. The DB-IP CSV archives are downloaded to memory, bounded to 16 MiB compressed and 64 MiB expanded, and are not saved into the repository.
 
 ## Sources, attribution, and licensing
 

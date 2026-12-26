@@ -82,3 +82,17 @@ test('reports partial cross-registry prefix overlap without merging or widening 
   assert.deepEqual(resources.ipv4.map((record) => record.cidr), ['192.0.2.0/24', '192.0.2.0/25']);
   assert.deepEqual(resources.crossRegistryOverlaps, [{ first: '192.0.2.0/24', second: '192.0.2.0/25', registries: ['afrinic', 'ripencc'] }]);
 });
+
+test('AFRINIC falls back after timeout and invalid data and records the successful mirror', async () => {
+  const { fetchAfrinicSnapshot, AFRINIC_MIRRORS } = require('../dist/sources/afrinic.js');
+  const visited = [];
+  const snapshot = await fetchAfrinicSnapshot(async url => {
+    visited.push(url);
+    if (visited.length === 1) throw new Error('timed out');
+    if (visited.length === 2) return 'invalid';
+    return source('afrinic', afrinicRows);
+  });
+  assert.deepEqual(visited.map(url => new URL(url).hostname), ['ftp.ripe.net', 'ftp.iana.org', 'ftp.apnic.net']);
+  assert.equal(snapshot.sourceUrl, AFRINIC_MIRRORS[2]);
+  assert.equal(snapshot.records.length, 3);
+});
