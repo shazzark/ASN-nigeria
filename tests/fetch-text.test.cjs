@@ -188,3 +188,14 @@ test('rejects HTTPS downgrade redirects without contacting the target', async ()
     https.get = originalGet;
   }
 });
+
+test('recovers from a deadline followed by an empty download', async () => {
+  let calls = 0;
+  const request = async () => {
+    calls++;
+    if (calls === 1) throw new DOMException('deadline', 'AbortError');
+    return sourceResponse(200, calls === 2 ? '' : 'complete');
+  };
+  assert.equal(await fetchDelegatedStatistics('https://example.test/stats', 'afrinic', request), 'complete');
+  assert.equal(calls, 3);
+});

@@ -2,7 +2,7 @@ import https from "node:https";
 import type { IncomingMessage } from "node:http";
 import type { RegistryName } from "../types/resource";
 
-const REQUEST_TIMEOUT_MS = 30_000;
+const REQUEST_TIMEOUT_MS = 20_000;
 const MAX_ATTEMPTS = 3;
 const MAX_RETRY_AFTER_MS = 30_000;
 const MAX_REDIRECTS = 5;
@@ -101,7 +101,9 @@ async function requestSource(url: string, signal: AbortSignal, maxBytes: number)
       continue;
     }
 
-    const body = await readResponseBuffer(response, maxBytes);
+    const success = status === 200;
+    if (!success) response.destroy();
+    const body = success ? await readResponseBuffer(response, maxBytes) : Buffer.alloc(0);
     return {
       status,
       statusText: response.statusMessage ?? "",
@@ -135,26 +137,25 @@ export async function fetchSourceBuffer(
   for (let attempt = 1; attempt <= MAX_ATTEMPTS; attempt += 1) {
     const controller = new AbortController();
     const timeout = setTimeout(() => controller.abort(), REQUEST_TIMEOUT_MS);
-    let delayBeforeRetryMs = backoffMs;
+    let delayBeforeRetryMs = backoffMs + Math.floor(Math.random() * backoffMs / 2);
     try {
       const response = await request(url, controller.signal, maxBytes);
       const body = response.body ?? Buffer.from(Reflect.get(response, "text") as string ?? "");
-      if (response.status < 200 || response.status >= 300) {
+      if (response.status !== 200) {
         const error = new Error(`${source} returned HTTP ${response.status} ${response.statusText}`);
-        if (response.status !== 408 && response.status !== 429 && response.status < 500) throw error;
+        if (response.status !== 408 && response.status !== 429 && response.status < 500) throw new SourceProtocolError(error.message);
         lastError = error;
-        delayBeforeRetryMs = retryAfterMs(response.retryAfter) ?? backoffMs;
+        delayBeforeRetryMs = retryAfterMs(response.retryAfter) ?? delayBeforeRetryMs;
       } else {
         if (response.contentType && !acceptedContentTypes.some((pattern) => pattern.test(response.contentType!))) {
-          throw new Error(`Unexpected ${source} content type: ${response.contentType}`);
+          throw new SourceProtocolError(`Unexpected ${source} content type: ${response.contentType}`);
         }
         if (body.length === 0) throw new Error(`${source} returned an empty response`);
         return body;
       }
     } catch (error) {
-      if (error instanceof SourceProtocolError) throw error;
-      if (error instanceof Error && (error.message.startsWith(`${source} returned HTTP `) || error.message.startsWith(`Unexpected ${source} content type:`) || error.message === `${source} returned an empty response`)) {
-        throw error;
+      if (error instanceof SourceProtocolError) {
+        throw new Error(`${source} ${url} attempt ${attempt}/${MAX_ATTEMPTS}: ${error.message}`);
       }
       lastError = error instanceof Error && error.name === "AbortError"
         ? new Error(`request timed out after ${REQUEST_TIMEOUT_MS} ms`)
@@ -163,11 +164,12 @@ export async function fetchSourceBuffer(
       clearTimeout(timeout);
     }
 
+    console.warn(`${source} ${url} attempt ${attempt}/${MAX_ATTEMPTS}: ${errorMessage(lastError)}`);
     if (attempt < MAX_ATTEMPTS) {
       await new Promise((resolveDelay) => setTimeout(resolveDelay, delayBeforeRetryMs));
       backoffMs = Math.min(backoffMs * 2, MAX_RETRY_AFTER_MS);
     }
   }
 
-  throw new Error(`${source} request failed after ${MAX_ATTEMPTS} attempts: ${errorMessage(lastError)}`);
+  throw new Error(`${source} ${url} request failed after ${MAX_ATTEMPTS} attempts: ${errorMessage(lastError)}`);
 }

@@ -65,9 +65,9 @@ export async function fetchDbipRelease(kind: "country" | "asn"): Promise<DbipCsv
   ]);
   let expanded: Buffer;
   try { expanded = gunzipSync(compressed, { maxOutputLength: MAX_EXPANDED_BYTES }); }
-  catch (error) { throw new Error(`DB-IP ${kind} download is not a valid bounded gzip file`, { cause: error }); }
+  catch (error) { throw new Error(`DB-IP ${kind} download ${release.downloadUrl} is not a valid bounded gzip file`, { cause: error }); }
   const actualSha1 = createHash("sha1").update(expanded).digest("hex");
-  if (actualSha1 !== release.sha1) throw new Error(`DB-IP ${kind} CSV checksum mismatch for ${release.releaseMonth}`);
+  if (actualSha1 !== release.sha1) throw new Error(`DB-IP ${kind} CSV checksum mismatch for ${release.downloadUrl}`);
   const text = expanded.toString("utf8");
   if (text.includes("\uFFFD")) throw new Error(`DB-IP ${kind} CSV is not valid UTF-8`);
   return { release, text };

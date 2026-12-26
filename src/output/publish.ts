@@ -19,8 +19,8 @@ export async function publishFiles(files: ReadonlyMap<string, string>, root = pr
         else throw error;
       }
       const temporary = `${target}.${randomUUID()}.tmp`;
-      await writeFile(temporary, contents, "utf8");
       staged.push({ target, temporary });
+      await writeFile(temporary, contents, "utf8");
     }
     for (const item of staged) {
       await renameFile(item.temporary, item.target);
@@ -32,7 +32,12 @@ export async function publishFiles(files: ReadonlyMap<string, string>, root = pr
       try {
         const contents = previous.get(target);
         if (contents === null) await rm(target, { force: true });
-        else if (contents !== undefined) await writeFile(target, contents, "utf8");
+        else if (contents !== undefined) {
+          const temporary = `${target}.${randomUUID()}.tmp`;
+          staged.push({ target, temporary });
+          await writeFile(temporary, contents, "utf8");
+          await rename(temporary, target);
+        }
       } catch (rollbackError) {
         rollbackErrors.push(rollbackError);
       }
