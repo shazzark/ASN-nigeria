@@ -1233,6 +1233,17 @@
       ]
     },
     {
+      "cidr": "102.200.72.0/22",
+      "claims": [
+        {
+          "registry": "afrinic",
+          "holderId": "F365FD7C",
+          "date": "20261228",
+          "status": "allocated"
+        }
+      ]
+    },
+    {
       "cidr": "102.200.100.0/22",
       "claims": [
         {

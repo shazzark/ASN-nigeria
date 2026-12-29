@@ -6116,5 +6116,18 @@
         "status": "allocated"
       }
     ]
+  },
+  {
+    "asn": 329871,
+    "name": null,
+    "nameSource": null,
+    "claims": [
+      {
+        "registry": "afrinic",
+        "holderId": "F365FD7C",
+        "date": "20261228",
+        "status": "allocated"
+      }
+    ]
   }
 ]
