@@ -3,8 +3,8 @@
     {
       "registry": "afrinic",
       "sourceUrl": "https://ftp.ripe.net/pub/stats/afrinic/delegated-afrinic-extended-latest",
-      "sourceSerial": "20261229",
-      "records": 20130,
+      "sourceSerial": "20270101",
+      "records": 20138,
       "selectedNgRecords": 849,
       "documentationUrl": "https://ftp.afrinic.net/stats/afrinic/README-EXTENDED.txt",
       "termsUrl": "https://ftp.afrinic.net/stats/afrinic/README-EXTENDED.txt",
@@ -14,8 +14,8 @@
     {
       "registry": "apnic",
       "sourceUrl": "https://ftp.apnic.net/stats/apnic/delegated-apnic-extended-latest",
-      "sourceSerial": "20261229",
-      "records": 192279,
+      "sourceSerial": "20270101",
+      "records": 192317,
       "selectedNgRecords": 0,
       "documentationUrl": "https://ftp.apnic.net/stats/apnic/README-EXTENDED.TXT",
       "termsUrl": "https://ftp.apnic.net/stats/apnic/README-EXTENDED.TXT",
@@ -25,8 +25,8 @@
     {
       "registry": "arin",
       "sourceUrl": "https://ftp.arin.net/pub/stats/arin/delegated-arin-extended-latest",
-      "sourceSerial": "1798466422766",
-      "records": 206853,
+      "sourceSerial": "1798725624061",
+      "records": 206994,
       "selectedNgRecords": 0,
       "documentationUrl": "https://www.arin.net/reference/research/statistics/nro_stats/",
       "termsUrl": "https://www.arin.net/reference/research/statistics/nro_stats/",
@@ -36,8 +36,8 @@
     {
       "registry": "lacnic",
       "sourceUrl": "https://ftp.lacnic.net/pub/stats/lacnic/delegated-lacnic-extended-latest",
-      "sourceSerial": "20261229",
-      "records": 98495,
+      "sourceSerial": "20270101",
+      "records": 98531,
       "selectedNgRecords": 0,
       "documentationUrl": "https://ftp.lacnic.net/pub/stats/lacnic/README",
       "termsUrl": "https://ftp.lacnic.net/pub/stats/lacnic/disclaimer.txt",
@@ -47,7 +47,7 @@
   ],
   "countryCode": "NG",
   "meaning": "AFRINIC, APNIC, ARIN and LACNIC registry allocations and assignments recorded with country code NG; these records are not observed BGP routes and do not identify physical IP location.",
-  "fetchedAt": "2026-12-29T13:43:21.905Z",
+  "fetchedAt": "2027-01-01T11:27:44.912Z",
   "counts": {
     "asns": 297,
     "ipv4": 415,

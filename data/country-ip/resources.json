@@ -15,6 +15,13 @@
       ]
     },
     {
+      "start": "2.216.72.0",
+      "end": "2.216.73.255",
+      "cidrs": [
+        "2.216.72.0/23"
+      ]
+    },
+    {
       "start": "3.175.217.0",
       "end": "3.175.217.255",
       "cidrs": [
@@ -65,17 +72,6 @@
       ]
     },
     {
-      "start": "15.235.5.8",
-      "end": "15.235.5.255",
-      "cidrs": [
-        "15.235.5.8/29",
-        "15.235.5.16/28",
-        "15.235.5.32/27",
-        "15.235.5.64/26",
-        "15.235.5.128/25"
-      ]
-    },
-    {
       "start": "18.64.212.0",
       "end": "18.64.224.255",
       "cidrs": [
@@ -104,6 +100,13 @@
       "end": "23.32.248.255",
       "cidrs": [
         "23.32.248.0/24"
+      ]
+    },
+    {
+      "start": "23.191.232.0",
+      "end": "23.191.232.255",
+      "cidrs": [
+        "23.191.232.0/24"
       ]
     },
     {
@@ -202,13 +205,6 @@
       "end": "41.58.255.255",
       "cidrs": [
         "41.58.0.0/16"
-      ]
-    },
-    {
-      "start": "41.60.179.0",
-      "end": "41.60.179.255",
-      "cidrs": [
-        "41.60.179.0/24"
       ]
     },
     {
@@ -458,10 +454,10 @@
       ]
     },
     {
-      "start": "41.173.190.0",
-      "end": "41.173.190.255",
+      "start": "41.173.191.0",
+      "end": "41.173.191.255",
       "cidrs": [
-        "41.173.190.0/24"
+        "41.173.191.0/24"
       ]
     },
     {
@@ -469,6 +465,13 @@
       "end": "41.173.243.255",
       "cidrs": [
         "41.173.240.0/22"
+      ]
+    },
+    {
+      "start": "41.175.210.0",
+      "end": "41.175.210.255",
+      "cidrs": [
+        "41.175.210.0/24"
       ]
     },
     {
@@ -490,6 +493,13 @@
       "end": "41.190.31.255",
       "cidrs": [
         "41.190.0.0/19"
+      ]
+    },
+    {
+      "start": "41.194.18.240",
+      "end": "41.194.18.255",
+      "cidrs": [
+        "41.194.18.240/28"
       ]
     },
     {
@@ -574,13 +584,32 @@
     },
     {
       "start": "41.216.216.232",
-      "end": "41.216.223.255",
+      "end": "41.216.218.31",
       "cidrs": [
         "41.216.216.232/29",
         "41.216.216.240/28",
         "41.216.217.0/24",
-        "41.216.218.0/23",
-        "41.216.220.0/22"
+        "41.216.218.0/27"
+      ]
+    },
+    {
+      "start": "41.216.218.224",
+      "end": "41.216.220.95",
+      "cidrs": [
+        "41.216.218.224/27",
+        "41.216.219.0/24",
+        "41.216.220.0/26",
+        "41.216.220.64/27"
+      ]
+    },
+    {
+      "start": "41.216.220.244",
+      "end": "41.216.223.255",
+      "cidrs": [
+        "41.216.220.244/30",
+        "41.216.220.248/29",
+        "41.216.221.0/24",
+        "41.216.222.0/23"
       ]
     },
     {
@@ -767,10 +796,17 @@
       ]
     },
     {
-      "start": "45.199.204.0",
+      "start": "45.199.205.0",
       "end": "45.199.205.255",
       "cidrs": [
-        "45.199.204.0/23"
+        "45.199.205.0/24"
+      ]
+    },
+    {
+      "start": "45.202.196.0",
+      "end": "45.202.196.255",
+      "cidrs": [
+        "45.202.196.0/24"
       ]
     },
     {
@@ -901,6 +937,13 @@
       "end": "63.103.143.255",
       "cidrs": [
         "63.103.140.0/22"
+      ]
+    },
+    {
+      "start": "63.219.52.0",
+      "end": "63.219.55.255",
+      "cidrs": [
+        "63.219.52.0/22"
       ]
     },
     {
@@ -1147,14 +1190,13 @@
       ]
     },
     {
-      "start": "80.248.237.22",
-      "end": "80.248.237.255",
+      "start": "80.248.235.40",
+      "end": "80.248.235.255",
       "cidrs": [
-        "80.248.237.22/31",
-        "80.248.237.24/29",
-        "80.248.237.32/27",
-        "80.248.237.64/26",
-        "80.248.237.128/25"
+        "80.248.235.40/29",
+        "80.248.235.48/28",
+        "80.248.235.64/26",
+        "80.248.235.128/25"
       ]
     },
     {
@@ -1215,6 +1257,13 @@
       ]
     },
     {
+      "start": "82.197.79.0",
+      "end": "82.197.79.255",
+      "cidrs": [
+        "82.197.79.0/24"
+      ]
+    },
+    {
       "start": "83.101.48.0",
       "end": "83.101.63.255",
       "cidrs": [
@@ -1226,6 +1275,13 @@
       "end": "83.143.15.255",
       "cidrs": [
         "83.143.8.0/21"
+      ]
+    },
+    {
+      "start": "83.229.122.0",
+      "end": "83.229.123.255",
+      "cidrs": [
+        "83.229.122.0/23"
       ]
     },
     {
@@ -1283,10 +1339,11 @@
       ]
     },
     {
-      "start": "87.249.78.0",
-      "end": "87.249.78.255",
+      "start": "87.249.78.128",
+      "end": "87.249.79.127",
       "cidrs": [
-        "87.249.78.0/24"
+        "87.249.78.128/25",
+        "87.249.79.0/25"
       ]
     },
     {
@@ -1775,6 +1832,20 @@
       "end": "102.176.247.255",
       "cidrs": [
         "102.176.240.0/21"
+      ]
+    },
+    {
+      "start": "102.200.100.0",
+      "end": "102.200.103.255",
+      "cidrs": [
+        "102.200.100.0/22"
+      ]
+    },
+    {
+      "start": "102.200.128.0",
+      "end": "102.200.131.255",
+      "cidrs": [
+        "102.200.128.0/22"
       ]
     },
     {
@@ -3132,17 +3203,6 @@
       ]
     },
     {
-      "start": "129.134.64.0",
-      "end": "129.134.64.229",
-      "cidrs": [
-        "129.134.64.0/25",
-        "129.134.64.128/26",
-        "129.134.64.192/27",
-        "129.134.64.224/30",
-        "129.134.64.228/31"
-      ]
-    },
-    {
       "start": "129.205.96.0",
       "end": "129.205.127.255",
       "cidrs": [
@@ -3192,6 +3252,20 @@
         "134.238.97.0/24",
         "134.238.98.0/25",
         "134.238.98.128/27"
+      ]
+    },
+    {
+      "start": "135.129.39.0",
+      "end": "135.129.39.255",
+      "cidrs": [
+        "135.129.39.0/24"
+      ]
+    },
+    {
+      "start": "135.129.52.0",
+      "end": "135.129.52.255",
+      "cidrs": [
+        "135.129.52.0/24"
       ]
     },
     {
@@ -3251,6 +3325,13 @@
       ]
     },
     {
+      "start": "144.126.83.0",
+      "end": "144.126.83.255",
+      "cidrs": [
+        "144.126.83.0/24"
+      ]
+    },
+    {
       "start": "146.23.42.0",
       "end": "146.23.43.255",
       "cidrs": [
@@ -3283,13 +3364,6 @@
       "end": "150.107.126.255",
       "cidrs": [
         "150.107.126.0/24"
-      ]
-    },
-    {
-      "start": "151.246.211.0",
-      "end": "151.246.211.255",
-      "cidrs": [
-        "151.246.211.0/24"
       ]
     },
     {
@@ -3412,10 +3486,10 @@
       ]
     },
     {
-      "start": "156.244.209.0",
-      "end": "156.244.209.255",
+      "start": "157.52.115.0",
+      "end": "157.52.115.255",
       "cidrs": [
-        "156.244.209.0/24"
+        "157.52.115.0/24"
       ]
     },
     {
@@ -3688,6 +3762,13 @@
       ]
     },
     {
+      "start": "170.62.128.0",
+      "end": "170.62.128.255",
+      "cidrs": [
+        "170.62.128.0/24"
+      ]
+    },
+    {
       "start": "172.69.12.0",
       "end": "172.69.12.255",
       "cidrs": [
@@ -3798,6 +3879,13 @@
       "end": "187.40.243.255",
       "cidrs": [
         "187.40.243.0/24"
+      ]
+    },
+    {
+      "start": "187.98.181.0",
+      "end": "187.98.181.255",
+      "cidrs": [
+        "187.98.181.0/24"
       ]
     },
     {
@@ -4633,6 +4721,13 @@
       ]
     },
     {
+      "start": "199.232.84.0",
+      "end": "199.232.87.255",
+      "cidrs": [
+        "199.232.84.0/22"
+      ]
+    },
+    {
       "start": "204.8.206.0",
       "end": "204.8.207.255",
       "cidrs": [
@@ -4779,13 +4874,6 @@
       ]
     },
     {
-      "start": "216.139.181.128",
-      "end": "216.139.181.255",
-      "cidrs": [
-        "216.139.181.128/25"
-      ]
-    },
-    {
       "start": "216.151.191.0",
       "end": "216.151.191.255",
       "cidrs": [
@@ -4924,6 +5012,13 @@
       ]
     },
     {
+      "start": "2001:470:5314::",
+      "end": "2001:470:5314:ffff:ffff:ffff:ffff:ffff",
+      "cidrs": [
+        "2001:470:5314::/48"
+      ]
+    },
+    {
       "start": "2001:470:6879::",
       "end": "2001:470:6879:ffff:ffff:ffff:ffff:ffff",
       "cidrs": [
@@ -5040,13 +5135,6 @@
       "end": "2001:470:f976:ffff:ffff:ffff:ffff:ffff",
       "cidrs": [
         "2001:470:f976::/48"
-      ]
-    },
-    {
-      "start": "2001:470:fa1e::",
-      "end": "2001:470:fa1e:ffff:ffff:ffff:ffff:ffff",
-      "cidrs": [
-        "2001:470:fa1e::/48"
       ]
     },
     {
@@ -5558,6 +5646,13 @@
       ]
     },
     {
+      "start": "2604:4500:1d::",
+      "end": "2604:4500:1d:ffff:ffff:ffff:ffff:ffff",
+      "cidrs": [
+        "2604:4500:1d::/48"
+      ]
+    },
+    {
       "start": "2604:4500:1500::",
       "end": "2604:4500:15ff:ffff:ffff:ffff:ffff:ffff",
       "cidrs": [
@@ -5576,6 +5671,13 @@
       "end": "2605:59c0:eff:ffff:ffff:ffff:ffff:ffff",
       "cidrs": [
         "2605:59c0:e00::/40"
+      ]
+    },
+    {
+      "start": "2605:59c0:500f::",
+      "end": "2605:59c0:500f:ffff:ffff:ffff:ffff:ffff",
+      "cidrs": [
+        "2605:59c0:500f::/48"
       ]
     },
     {
@@ -5689,28 +5791,6 @@
       "cidrs": [
         "2a01:e281:ac00::/46",
         "2a01:e281:ac04::/47"
-      ]
-    },
-    {
-      "start": "2a02:d21:0:1::",
-      "end": "2a02:d21:0:ffff:ffff:ffff:ffff:ffff",
-      "cidrs": [
-        "2a02:d21:0:1::/64",
-        "2a02:d21:0:2::/63",
-        "2a02:d21:0:4::/62",
-        "2a02:d21:0:8::/61",
-        "2a02:d21:0:10::/60",
-        "2a02:d21:0:20::/59",
-        "2a02:d21:0:40::/58",
-        "2a02:d21:0:80::/57",
-        "2a02:d21:0:100::/56",
-        "2a02:d21:0:200::/55",
-        "2a02:d21:0:400::/54",
-        "2a02:d21:0:800::/53",
-        "2a02:d21:0:1000::/52",
-        "2a02:d21:0:2000::/51",
-        "2a02:d21:0:4000::/50",
-        "2a02:d21:0:8000::/49"
       ]
     },
     {
@@ -5870,6 +5950,27 @@
       ]
     },
     {
+      "start": "2a04:1d42:7c00::",
+      "end": "2a04:1d42:7cff:ffff:ffff:ffff:ffff:ffff",
+      "cidrs": [
+        "2a04:1d42:7c00::/40"
+      ]
+    },
+    {
+      "start": "2a04:1d44:7c00::",
+      "end": "2a04:1d44:7cff:ffff:ffff:ffff:ffff:ffff",
+      "cidrs": [
+        "2a04:1d44:7c00::/40"
+      ]
+    },
+    {
+      "start": "2a04:1d47:7c00::",
+      "end": "2a04:1d47:7cff:ffff:ffff:ffff:ffff:ffff",
+      "cidrs": [
+        "2a04:1d47:7c00::/40"
+      ]
+    },
+    {
       "start": "2a04:4e41:1322::",
       "end": "2a04:4e41:1322:ffff:ffff:ffff:ffff:ffff",
       "cidrs": [
@@ -5898,6 +5999,111 @@
       ]
     },
     {
+      "start": "2a04:4e42:55::",
+      "end": "2a04:4e42:55:ffff:ffff:ffff:ffff:ffff",
+      "cidrs": [
+        "2a04:4e42:55::/48"
+      ]
+    },
+    {
+      "start": "2a04:4e42:1055::",
+      "end": "2a04:4e42:1055:ffff:ffff:ffff:ffff:ffff",
+      "cidrs": [
+        "2a04:4e42:1055::/48"
+      ]
+    },
+    {
+      "start": "2a04:4e42:2055::",
+      "end": "2a04:4e42:2055:ffff:ffff:ffff:ffff:ffff",
+      "cidrs": [
+        "2a04:4e42:2055::/48"
+      ]
+    },
+    {
+      "start": "2a04:4e42:3055::",
+      "end": "2a04:4e42:3055:ffff:ffff:ffff:ffff:ffff",
+      "cidrs": [
+        "2a04:4e42:3055::/48"
+      ]
+    },
+    {
+      "start": "2a04:4e42:4055::",
+      "end": "2a04:4e42:4055:ffff:ffff:ffff:ffff:ffff",
+      "cidrs": [
+        "2a04:4e42:4055::/48"
+      ]
+    },
+    {
+      "start": "2a04:4e42:5055::",
+      "end": "2a04:4e42:5055:ffff:ffff:ffff:ffff:ffff",
+      "cidrs": [
+        "2a04:4e42:5055::/48"
+      ]
+    },
+    {
+      "start": "2a04:4e42:6055::",
+      "end": "2a04:4e42:6055:ffff:ffff:ffff:ffff:ffff",
+      "cidrs": [
+        "2a04:4e42:6055::/48"
+      ]
+    },
+    {
+      "start": "2a04:4e42:7055::",
+      "end": "2a04:4e42:7055:ffff:ffff:ffff:ffff:ffff",
+      "cidrs": [
+        "2a04:4e42:7055::/48"
+      ]
+    },
+    {
+      "start": "2a04:4e42:8055::",
+      "end": "2a04:4e42:8055:ffff:ffff:ffff:ffff:ffff",
+      "cidrs": [
+        "2a04:4e42:8055::/48"
+      ]
+    },
+    {
+      "start": "2a04:4e42:9055::",
+      "end": "2a04:4e42:9055:ffff:ffff:ffff:ffff:ffff",
+      "cidrs": [
+        "2a04:4e42:9055::/48"
+      ]
+    },
+    {
+      "start": "2a04:4e42:a055::",
+      "end": "2a04:4e42:a055:ffff:ffff:ffff:ffff:ffff",
+      "cidrs": [
+        "2a04:4e42:a055::/48"
+      ]
+    },
+    {
+      "start": "2a04:4e42:b055::",
+      "end": "2a04:4e42:b055:ffff:ffff:ffff:ffff:ffff",
+      "cidrs": [
+        "2a04:4e42:b055::/48"
+      ]
+    },
+    {
+      "start": "2a04:4e42:c055::",
+      "end": "2a04:4e42:c055:ffff:ffff:ffff:ffff:ffff",
+      "cidrs": [
+        "2a04:4e42:c055::/48"
+      ]
+    },
+    {
+      "start": "2a04:4e42:d055::",
+      "end": "2a04:4e42:d055:ffff:ffff:ffff:ffff:ffff",
+      "cidrs": [
+        "2a04:4e42:d055::/48"
+      ]
+    },
+    {
+      "start": "2a04:4e42:f055::",
+      "end": "2a04:4e42:f055:ffff:ffff:ffff:ffff:ffff",
+      "cidrs": [
+        "2a04:4e42:f055::/48"
+      ]
+    },
+    {
       "start": "2a05:b0c2:1c0::",
       "end": "2a05:b0c2:1ff:ffff:ffff:ffff:ffff:ffff",
       "cidrs": [
@@ -5909,6 +6115,13 @@
       "end": "2a05:dfc1:1b14:ffff:ffff:ffff:ffff:ffff",
       "cidrs": [
         "2a05:dfc1:1b14::/48"
+      ]
+    },
+    {
+      "start": "2a06:9801:3441::",
+      "end": "2a06:9801:3441:ffff:ffff:ffff:ffff:ffff",
+      "cidrs": [
+        "2a06:9801:3441::/48"
       ]
     },
     {
@@ -6097,13 +6310,6 @@
       ]
     },
     {
-      "start": "2a0a:280:2762::",
-      "end": "2a0a:280:2763:ffff:ffff:ffff:ffff:ffff",
-      "cidrs": [
-        "2a0a:280:2762::/47"
-      ]
-    },
-    {
       "start": "2a0a:6040:5615::",
       "end": "2a0a:6040:5615:ffff:ffff:ffff:ffff:ffff",
       "cidrs": [
@@ -6118,6 +6324,13 @@
       ]
     },
     {
+      "start": "2a0a:6040:c323::",
+      "end": "2a0a:6040:c323:ffff:ffff:ffff:ffff:ffff",
+      "cidrs": [
+        "2a0a:6040:c323::/48"
+      ]
+    },
+    {
       "start": "2a0a:6044:77a4::",
       "end": "2a0a:6044:77a4:ffff:ffff:ffff:ffff:ffff",
       "cidrs": [
@@ -6129,6 +6342,13 @@
       "end": "2a0a:be01:3001:ffff:ffff:ffff:ffff:ffff",
       "cidrs": [
         "2a0a:be01:3000::/47"
+      ]
+    },
+    {
+      "start": "2a0b:21c1:6034::",
+      "end": "2a0b:21c1:6034:ffff:ffff:ffff:ffff:ffff",
+      "cidrs": [
+        "2a0b:21c1:6034::/48"
       ]
     },
     {
@@ -6181,10 +6401,26 @@
       ]
     },
     {
+      "start": "2a0e:cbc0:95::",
+      "end": "2a0e:cbc0:99:ffff:ffff:ffff:ffff:ffff",
+      "cidrs": [
+        "2a0e:cbc0:95::/48",
+        "2a0e:cbc0:96::/47",
+        "2a0e:cbc0:98::/47"
+      ]
+    },
+    {
       "start": "2a0f:1cc1:ca00::",
       "end": "2a0f:1cc1:caff:ffff:ffff:ffff:ffff:ffff",
       "cidrs": [
         "2a0f:1cc1:ca00::/40"
+      ]
+    },
+    {
+      "start": "2a0f:1cc4:8800::",
+      "end": "2a0f:1cc4:880f:ffff:ffff:ffff:ffff:ffff",
+      "cidrs": [
+        "2a0f:1cc4:8800::/44"
       ]
     },
     {
@@ -6255,6 +6491,13 @@
       ]
     },
     {
+      "start": "2a10:fa81:31b0::",
+      "end": "2a10:fa81:31b0:ffff:ffff:ffff:ffff:ffff",
+      "cidrs": [
+        "2a10:fa81:31b0::/48"
+      ]
+    },
+    {
       "start": "2a11:6c7:d::",
       "end": "2a11:6c7:d:ffff:ffff:ffff:ffff:ffff",
       "cidrs": [
@@ -6283,6 +6526,15 @@
       ]
     },
     {
+      "start": "2a11:6c7:5200::",
+      "end": "2a11:6c7:5fff:ffff:ffff:ffff:ffff:ffff",
+      "cidrs": [
+        "2a11:6c7:5200::/39",
+        "2a11:6c7:5400::/38",
+        "2a11:6c7:5800::/37"
+      ]
+    },
+    {
       "start": "2a11:840:13::",
       "end": "2a11:840:13:ffff:ffff:ffff:ffff:ffff",
       "cidrs": [
@@ -6304,10 +6556,10 @@
       ]
     },
     {
-      "start": "2a11:f142:f000::",
-      "end": "2a11:f142:ffff:ffff:ffff:ffff:ffff:ffff",
+      "start": "2a12:bec0:396::",
+      "end": "2a12:bec0:396:ffff:ffff:ffff:ffff:ffff",
       "cidrs": [
-        "2a11:f142:f000::/36"
+        "2a12:bec0:396::/48"
       ]
     },
     {
@@ -6360,13 +6612,6 @@
       ]
     },
     {
-      "start": "2a13:c8c4:fde6::",
-      "end": "2a13:c8c4:fde6:ffff:ffff:ffff:ffff:ffff",
-      "cidrs": [
-        "2a13:c8c4:fde6::/48"
-      ]
-    },
-    {
       "start": "2a14:2d45:a200::",
       "end": "2a14:2d45:a2ff:ffff:ffff:ffff:ffff:ffff",
       "cidrs": [
@@ -6406,6 +6651,13 @@
       "end": "2a14:7581:c09f:ffff:ffff:ffff:ffff:ffff",
       "cidrs": [
         "2a14:7581:c090::/44"
+      ]
+    },
+    {
+      "start": "2a14:7583:fc23::",
+      "end": "2a14:7583:fc23:ffff:ffff:ffff:ffff:ffff",
+      "cidrs": [
+        "2a14:7583:fc23::/48"
       ]
     },
     {
@@ -6722,6 +6974,13 @@
       "end": "2c0f:5820:ffff:ffff:ffff:ffff:ffff:ffff",
       "cidrs": [
         "2c0f:5820::/32"
+      ]
+    },
+    {
+      "start": "2c0f:5fa0::",
+      "end": "2c0f:5fa0:ffff:ffff:ffff:ffff:ffff:ffff",
+      "cidrs": [
+        "2c0f:5fa0::/32"
       ]
     },
     {
@@ -7371,6 +7630,15 @@
       ]
     },
     {
+      "asn": 6282,
+      "families": [
+        "ipv4"
+      ],
+      "organizationNames": [
+        "Fiber Optical Network LLC"
+      ]
+    },
+    {
       "asn": 6453,
       "families": [
         "ipv4"
@@ -7404,15 +7672,6 @@
       ],
       "organizationNames": [
         "Chevron Corporation"
-      ]
-    },
-    {
-      "asn": 8075,
-      "families": [
-        "ipv6"
-      ],
-      "organizationNames": [
-        "Microsoft Corporation"
       ]
     },
     {
@@ -7583,6 +7842,15 @@
       ]
     },
     {
+      "asn": 17561,
+      "families": [
+        "ipv4"
+      ],
+      "organizationNames": [
+        "Larus Limited"
+      ]
+    },
+    {
       "asn": 20598,
       "families": [
         "ipv4"
@@ -7613,7 +7881,8 @@
     {
       "asn": 21859,
       "families": [
-        "ipv4"
+        "ipv4",
+        "ipv6"
       ],
       "organizationNames": [
         "Zenlayer Inc"
@@ -8227,15 +8496,6 @@
       ]
     },
     {
-      "asn": 37350,
-      "families": [
-        "ipv4"
-      ],
-      "organizationNames": [
-        "Dimension Data Ltd"
-      ]
-    },
-    {
       "asn": 37398,
       "families": [
         "ipv4"
@@ -8287,6 +8547,15 @@
       ],
       "organizationNames": [
         "KKON Technologies Ltd"
+      ]
+    },
+    {
+      "asn": 37443,
+      "families": [
+        "ipv4"
+      ],
+      "organizationNames": [
+        "Usmanu Danfodiyo University"
       ]
     },
     {
@@ -8349,6 +8618,7 @@
     {
       "asn": 37506,
       "families": [
+        "ipv4",
         "ipv6"
       ],
       "organizationNames": [
@@ -8586,6 +8856,15 @@
       ]
     },
     {
+      "asn": 40929,
+      "families": [
+        "ipv6"
+      ],
+      "organizationNames": [
+        "MoeDove"
+      ]
+    },
+    {
       "asn": 43357,
       "families": [
         "ipv6"
@@ -8670,6 +8949,7 @@
     {
       "asn": 54113,
       "families": [
+        "ipv4",
         "ipv6"
       ],
       "organizationNames": [
@@ -8729,7 +9009,16 @@
         "ipv6"
       ],
       "organizationNames": [
-        "AFR-IX TELECOM S.L."
+        "AFR-IX TELECOM S.A."
+      ]
+    },
+    {
+      "asn": 60728,
+      "families": [
+        "ipv6"
+      ],
+      "organizationNames": [
+        "Andreas Fink trading as Fink Telecom Services GmbH"
       ]
     },
     {
@@ -8819,6 +9108,15 @@
       ]
     },
     {
+      "asn": 139659,
+      "families": [
+        "ipv4"
+      ],
+      "organizationNames": [
+        "LUCIDACLOUD LIMITED"
+      ]
+    },
+    {
       "asn": 139923,
       "families": [
         "ipv4"
@@ -8847,12 +9145,12 @@
       ]
     },
     {
-      "asn": 197324,
+      "asn": 197860,
       "families": [
         "ipv6"
       ],
       "organizationNames": [
-        "Vladyslav Koba"
+        "Haruka Network Limited"
       ]
     },
     {
@@ -8925,7 +9223,7 @@
         "ipv4"
       ],
       "organizationNames": [
-        "Ivanov Vitaliy Sergeevich"
+        "XServer OU"
       ]
     },
     {
@@ -9091,6 +9389,15 @@
       ],
       "organizationNames": [
         "ETO Networks Limited"
+      ]
+    },
+    {
+      "asn": 214762,
+      "families": [
+        "ipv6"
+      ],
+      "organizationNames": [
+        "Sebastian Stefanek trading as MatHost.eu"
       ]
     },
     {
@@ -9312,7 +9619,8 @@
     {
       "asn": 328035,
       "families": [
-        "ipv4"
+        "ipv4",
+        "ipv6"
       ],
       "organizationNames": [
         "Zeta-web Nigeria Limited"
@@ -9484,15 +9792,6 @@
       ]
     },
     {
-      "asn": 328324,
-      "families": [
-        "ipv4"
-      ],
-      "organizationNames": [
-        "Federal University of Agriculture"
-      ]
-    },
-    {
       "asn": 328332,
       "families": [
         "ipv4"
@@ -9508,15 +9807,6 @@
       ],
       "organizationNames": [
         "Castlenet Consulting Limited"
-      ]
-    },
-    {
-      "asn": 328362,
-      "families": [
-        "ipv4"
-      ],
-      "organizationNames": [
-        "University of Ilorin"
       ]
     },
     {
@@ -9644,16 +9934,6 @@
       ],
       "organizationNames": [
         "SYSCODES COMMUNICATIONS LIMITED"
-      ]
-    },
-    {
-      "asn": 328580,
-      "families": [
-        "ipv4",
-        "ipv6"
-      ],
-      "organizationNames": [
-        "O'Play Digital Services Limited"
       ]
     },
     {
@@ -10150,15 +10430,6 @@
       ]
     },
     {
-      "asn": 329273,
-      "families": [
-        "ipv4"
-      ],
-      "organizationNames": [
-        "Fastfeet Limited"
-      ]
-    },
-    {
       "asn": 329275,
       "families": [
         "ipv4"
@@ -10179,7 +10450,6 @@
     {
       "asn": 329307,
       "families": [
-        "ipv4",
         "ipv6"
       ],
       "organizationNames": [
@@ -10306,6 +10576,15 @@
       ]
     },
     {
+      "asn": 329519,
+      "families": [
+        "ipv4"
+      ],
+      "organizationNames": [
+        "BAT Computer Technologies Limited"
+      ]
+    },
+    {
       "asn": 329534,
       "families": [
         "ipv4"
@@ -10330,6 +10609,15 @@
       ],
       "organizationNames": [
         "Voisip Telecommunications Limited"
+      ]
+    },
+    {
+      "asn": 329560,
+      "families": [
+        "ipv4"
+      ],
+      "organizationNames": [
+        "Paribas Communications Limited"
       ]
     },
     {
@@ -10560,6 +10848,15 @@
       ],
       "organizationNames": [
         "AROSSCLOUD INC."
+      ]
+    },
+    {
+      "asn": 401380,
+      "families": [
+        "ipv4"
+      ],
+      "organizationNames": [
+        "CyberForest"
       ]
     },
     {
